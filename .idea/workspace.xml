@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="xserver:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3a98cdf8-9ddd-44bd-8608-95a484dd7a59" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Client/ProxyReferee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Client/ProxyReferee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/Server/Server.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/Server/Server.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Client/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/Client/Main.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Client/ProxyReferee$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/Client/ProxyReferee$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Client/ProxyReferee.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/Client/ProxyReferee.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/example/Client/XClients.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/example/Client/XClients.class" afterDir="false" />
+    </list>
+    <list id="c7b0477e-c178-4f2f-8d07-b13a62b1272e" name="Changes by eric" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JUnit5 Test Class" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2oqT72zR1q2FKGO0ojuWI91OjuV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ApplicationWithGui.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.BidirectionalEquationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardCollectionTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.buyCard.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.calculatePurchasePoints.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.canBuyCard.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.getCardPebblesCopy.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.isLessThan.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CardTest.storeCard.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ComparatorUtilsTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EndGameStateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EquationTableTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.getTurnState.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.handleBonus.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.handleBonus2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.handleBonus3.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.handleRequestCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.handleRequestPebbleOrTrades.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.isGameOver.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.isGameOver2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.isGameOver3.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.GameStateTest.isGameOver4.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MaxCardsStrategyTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MaxCardsStrategyTest.makeMove2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MaxPointsStrategyTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PebbleCollectionTest.compareWallet.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PebbleCollectionTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PebbleCollectionTest.getPebblesCopy.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PebbleCollectionTest.putPebbleQuantity.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.lose.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.name.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.requestCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.requestPebbleOrTrades.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.setup.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyPlayerTest.win.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.requestCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.requestExchange.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.requestOneCard.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.run.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ProxyRefereeTest.setupAndWin.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PurchaseCardsStateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.PurchaseCardsStateTest.next.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RandomPebbleOrExchangesStateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RandomPebbleOrExchangesStateTest.next.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RefereeTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RefereeTest.run.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RefereeTest.run2.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RefereeTest.run3.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.calculateCardsPoint.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.canBuyCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.cantBuyCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.cantBuyCardsDoesntExist.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.gameOverBankIsEmptyAndCantPurchase.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.gameOverNoMorePlayers.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.gameOverNoMoreVisibleCards.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.gameOverWinner.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.invalidCardPurchases.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.invalidCardPurchasesDoesntExist.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.invalidExchanges.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.invalidExchangesDoesntExist.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.invalidRandomPebble.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.pickPebble.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.validCardPurchases.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.validExchanges.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RuleBookTest.validRandomPebble.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.Run All Test.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SetupStateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.SetupStateTest.next.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.UnidirectionalEquationTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.run all test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.ServerWithGUI.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.TheObserver [javafx:run...].executor&quot;: &quot;Run&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/liwanyi/Desktop/educational-beavers/Bazaar/Common/Remote&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Artifacts&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.4862069&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main" />
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="org.example.Server" />
+      <recent name="org.example.Client" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.Run All Test">
+    <configuration name="Main" type="Application" factoryName="Application" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="openjdk-22" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Client.Main" />
+      <module name="main" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EndGameStateTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.Referee.States.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.Referee.States" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Referee.States.EndGameStateTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GameStateTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.Referee.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.Referee" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Referee.GameStateTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProxyRefereeTest.setupAndWin" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.Client.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.Client" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Client.ProxyRefereeTest" />
+      <option name="METHOD_NAME" value="setupAndWin" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RefereeTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.Referee.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.Referee" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Referee.RefereeTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RefereeTest.run2" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="test" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.Referee.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.Referee" />
+      <option name="MAIN_CLASS_NAME" value="org.example.Referee.RefereeTest" />
+      <option name="METHOD_NAME" value="run2" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Run All Test" type="JUnit" factoryName="JUnit">
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="ALTERNATIVE_JRE_PATH" value="corretto-22" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="wholeProject" />
+      </option>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServerWithGUI" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="javafx:run" />
+                <option value="-DcommandlineArgs=50000 --show" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <configuration name="TheObserver [javafx:run...]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="javafx:run" />
+                <option value="-DcommandlineArgs=--show" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.Main" />
+      <item itemvalue="JUnit.Run All Test" />
+      <item itemvalue="JUnit.EndGameStateTest" />
+      <item itemvalue="JUnit.GameStateTest" />
+      <item itemvalue="JUnit.ProxyRefereeTest.setupAndWin" />
+      <item itemvalue="JUnit.RefereeTest" />
+      <item itemvalue="JUnit.RefereeTest.run2" />
+      <item itemvalue="Maven.ServerWithGUI" />
+      <item itemvalue="Maven.TheObserver [javafx:run...]" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.GameStateTest" />
+        <item itemvalue="JUnit.ProxyRefereeTest.setupAndWin" />
+        <item itemvalue="JUnit.EndGameStateTest" />
+        <item itemvalue="JUnit.RefereeTest.run2" />
+        <item itemvalue="JUnit.RefereeTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3a98cdf8-9ddd-44bd-8608-95a484dd7a59" name="Changes" comment="" />
+      <created>1731595935908</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1731595935908</updated>
+      <workItem from="1731595936964" duration="65000" />
+      <workItem from="1731596055736" duration="7037000" />
+      <workItem from="1731618216843" duration="1630000" />
+      <workItem from="1731691351606" duration="2081000" />
+      <workItem from="1731963808085" duration="43461000" />
+      <workItem from="1732153728465" duration="24899000" />
+      <workItem from="1732568992510" duration="7322000" />
+      <workItem from="1732739586282" duration="55508000" />
+      <workItem from="1733775816302" duration="1040000" />
+      <workItem from="1733776861458" duration="14775000" />
+      <workItem from="1734385803217" duration="623000" />
+      <workItem from="1736382961262" duration="2000" />
+      <workItem from="1736387077123" duration="1095000" />
+      <workItem from="1757009886332" duration="1000" />
+      <workItem from="1762998466775" duration="221000" />
+      <workItem from="1763001828706" duration="516000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
